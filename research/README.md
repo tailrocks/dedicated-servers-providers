@@ -8,6 +8,12 @@ Use these dated reports to trace a price, understand an exclusion or see what a 
 
 The most recent pass comes first. Offer counts include different configurations and payment terms from the same seller.
 
+### 2 December 2026 · 256 GB workstation-class comparison
+
+Fresh public quotes for Threadripper PRO 9985WX and 9980X rentals, Hetzner AX162-2 and Singapore OVHcloud SCALE servers. The report compares monthly and prepaid terms, checks memory layouts and storage capacity, and derives three-year ownership capital limits from public tariffs. It also records current public workstation component prices and conditional Singapore colocation costs. [Rental and public hardware evidence](2026-12-02-workstation-rentals.md) · [Machine-readable public inputs](data/2026-12-02-workstation-rentals.json)
+
+This is a focused comparison with 256 GB configurations, not a revalidation of all 195 catalog entries. The dated ownership studies below retain their original inputs.
+
 ### 20 November 2026 · 195 offers
 
 This pass added 25 rows from 12 new sellers and one additional UHost configuration. It recovered Websupport.cz's annual product data, rejected conflicting checkout prices and tested BPHOST's ineligible coupons. [Summary, UHost storage upgrade, TezHost, reference checks and root exclusions](2026-11-20-further-options.md)

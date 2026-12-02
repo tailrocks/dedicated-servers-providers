@@ -1,0 +1,200 @@
+{
+  "as_of": "2026-12-02",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "scope": "Public dedicated rental offers with 256 GB RAM and at least 2 TB raw SSD; performance and memory layouts differ.",
+  "currency_reference": {
+    "date": "2026-12-01",
+    "EUR_SGD": 1.4085,
+    "EUR_USD": 1.0907,
+    "source": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+  },
+  "planning_scenarios": {
+    "common_nonrecoverable_gst_rate": 0.09,
+    "gst_note": "Apply to net tariffs for a common comparison; actual customer invoice and recovery eligibility must be confirmed.",
+    "average_wall_watts": 450,
+    "hours_per_month": 730,
+    "electricity_sgd_kwh_gross": 0.3116,
+    "electricity_sgd_kwh_net": 0.2859,
+    "electricity_source": "https://www.ema.gov.sg/consumer-information/electricity/buying-electricity/buying-at-regulated-tariff",
+    "power_note": "Unmeasured average whole-system load; Q4 2026 tariff used as a planning reference, not a tariff forecast.",
+    "existing_office_and_internet_incremental_monthly": 0,
+    "colo_monthly_net_sgd": 680,
+    "colo_setup": null,
+    "colo_note": "QUAPE 5U, 0.8 kVA, 100 Mbps shared; enquiry-only; setup not quoted; chassis and peak VA need approval.",
+    "colo_source": "https://www.quape.com/servers/colocation-server/"
+  },
+  "rentals": [
+    {
+      "id": "hetzner_ax162_2",
+      "provider": "Hetzner AX162-2",
+      "cpu": "AMD EPYC 9454P (48c/96t, Zen 4)",
+      "ram_gb": 256,
+      "storage": "2 × 1.92 TB datacenter NVMe (1.92 TB nominal RAID 1)",
+      "currency": "EUR",
+      "monthly_net": 844,
+      "setup_net": 419,
+      "min_term_months": 0,
+      "billing_months": 1,
+      "location": "Falkenstein DE / Helsinki FI",
+      "source_url": "https://www.hetzner.com/dedicated-rootserver/ax162/configurator/",
+      "notes": "Includes €1.70 monthly for a primary IPv4. 1 Gbps guaranteed, unlimited traffic. Hourly usage capped monthly; immediate cancellation. IPv6-only €842.30/month. DIMM layout undisclosed. Both locations offered, no unit count.",
+      "availability": "FSN1 / HEL1 in live availability feed",
+      "sources": [
+        "https://www.hetzner.com/_resources/app/data/app/live_data_prices.json",
+        "https://www.hetzner.com/_resources/app/data/app/live_data_upfront.json",
+        "https://docs.hetzner.com/robot/dedicated-server/server-lines/ax-server/",
+        "https://docs.hetzner.com/general/infrastructure-and-availability/ipv4-pricing/",
+        "https://docs.hetzner.com/general/billing-and-account-management/cancellation/cancellations-robot/"
+      ],
+      "last_checked": "2026-12-02",
+      "price_audit": {
+        "product_key": "ROBOT_1725",
+        "monthly_ipv6_only_eur": 842.3,
+        "monthly_ipv4_eur": 1.7,
+        "setup_eur": 419
+      }
+    },
+    {
+      "id": "ipprojects_9985wx",
+      "provider": "IP-Projects sTR5 XL G1",
+      "cpu": "AMD Threadripper PRO 9985WX (64c/128t, Zen 5)",
+      "ram_gb": 256,
+      "storage": "2 × 2 TB M.2 NVMe (2 TB nominal RAID 1 if configured)",
+      "currency": "EUR",
+      "monthly_net": 829.61,
+      "setup_net": 476.95,
+      "min_term_months": 12,
+      "billing_months": 1,
+      "location": "Frankfurt DE",
+      "source_url": "https://www.ip-projects.de/en/order/dedicated-server/amd-str5-xl-g1",
+      "notes": "4 × 64 GB DDR5 ECC RDIMM, listed at 4800. 2 × 1 Gbps redundant, 100 TB fair use, IPv4 + IPv6. Monthly billing on 12-month commitment. At a 24-month commitment and monthly billing, setup is zero. Net from Germany-gross component prices divided by 1.19.",
+      "availability": "Orderable YES; provider estimates 1–3 business days, no SKU reservation",
+      "sources": [
+        "https://www.ip-projects.de/en/dedicated-server/performance/amd_str5",
+        "https://www.ip-projects.de/api/order/products/dedicatedServer",
+        "https://www.ip-projects.de/api/order/products/dedicatedServer/AMD_STR5_XL_G1/slots"
+      ],
+      "annual_upfront_net": 9358.08,
+      "annual_upfront_setup_net": 476.95,
+      "biennial_upfront_net": 18118.83,
+      "biennial_upfront_setup_net": 0,
+      "last_checked": "2026-12-02",
+      "price_audit": {
+        "type": "AMD_STR5_XL_G1",
+        "source_german_vat_rate": 0.19,
+        "chassis_monthly_eur_including_german_vat": 545.7459,
+        "ram_4x64gb_monthly_eur_including_german_vat": 420.0938,
+        "nvme_2tb_unit_monthly_eur_including_german_vat": 10.6981,
+        "drive_quantity": 2,
+        "setup_12_month_eur_including_german_vat": 567.5705,
+        "formula": "(chassis + RAM + 2 * SSD) / 1.19, rounded once to cents"
+      },
+      "annual_24month_term_setup_net": 0,
+      "annual_24month_term_min_months": 24
+    },
+    {
+      "id": "ipprojects_9980x",
+      "provider": "IP-Projects sTR5 L G1",
+      "cpu": "AMD Threadripper 9980X (64c/128t, Zen 5)",
+      "ram_gb": 256,
+      "storage": "2 × 2 TB M.2 NVMe (2 TB nominal RAID 1 if configured)",
+      "currency": "EUR",
+      "monthly_net": 694.16,
+      "setup_net": 342.85,
+      "min_term_months": 12,
+      "billing_months": 1,
+      "location": "Frankfurt DE",
+      "source_url": "https://www.ip-projects.de/en/order/dedicated-server/amd-str5-l-g1",
+      "notes": "4 × 64 GB DDR5 ECC RDIMM, listed at 4800. 2 × 1 Gbps redundant, 100 TB fair use, IPv4 + IPv6. Monthly billing on 12-month commitment. At a 24-month commitment and monthly billing, setup is zero. Net from Germany-gross component prices divided by 1.19.",
+      "availability": "Orderable YES; provider estimates 1–3 business days, no SKU reservation",
+      "sources": [
+        "https://www.ip-projects.de/en/dedicated-server/performance/amd_str5",
+        "https://www.ip-projects.de/api/order/products/dedicatedServer",
+        "https://www.ip-projects.de/api/order/products/dedicatedServer/AMD_STR5_L_G1/slots"
+      ],
+      "annual_upfront_net": 7830.16,
+      "annual_upfront_setup_net": 342.85,
+      "biennial_upfront_net": 15160.52,
+      "biennial_upfront_setup_net": 0,
+      "last_checked": "2026-12-02",
+      "price_audit": {
+        "type": "AMD_STR5_L_G1",
+        "source_german_vat_rate": 0.19,
+        "chassis_monthly_eur_including_german_vat": 384.5604,
+        "ram_4x64gb_monthly_eur_including_german_vat": 420.0938,
+        "nvme_2tb_unit_monthly_eur_including_german_vat": 10.6981,
+        "drive_quantity": 2,
+        "setup_12_month_eur_including_german_vat": 407.9915,
+        "formula": "(chassis + RAM + 2 * SSD) / 1.19, rounded once to cents"
+      },
+      "annual_24month_term_setup_net": 0,
+      "annual_24month_term_min_months": 24
+    },
+    {
+      "id": "ovh_scale_a4_sg",
+      "provider": "OVHcloud SCALE-a4 2026",
+      "cpu": "AMD EPYC 9455 (48c/96t, Zen 5)",
+      "ram_gb": 256,
+      "storage": "2 × 1.92 TB Gen5 datacenter NVMe system pair (1.92 TB nominal RAID 1)",
+      "currency": "SGD",
+      "monthly_net": 1586.98,
+      "setup_net": 1166.99,
+      "min_term_months": 1,
+      "billing_months": 1,
+      "location": "Singapore SG",
+      "source_url": "https://www.ovhcloud.com/en-sg/bare-metal/scale/scale-a4/",
+      "notes": "S$1,166.99 base plus S$419.99 for 256 GB DDR5 ECC 4800. Includes both SSDs. Default uncommitted monthly option; 1 Gbps public, 25 TB traffic, 50 Gbps private. Annual prepaid S$18,343.57 with free installation. Rates exclude GST.",
+      "availability": "72H in exact-configuration stock feed",
+      "sources": [
+        "https://ca.api.ovh.com/1.0/order/catalog/public/baremetalServers?ovhSubsidiary=SG",
+        "https://ca.api.ovh.com/1.0/dedicated/server/datacenter/availabilities?server=26scaleamd04"
+      ],
+      "annual_upfront_net": 18343.57,
+      "annual_upfront_setup_net": 0,
+      "last_checked": "2026-12-02",
+      "price_audit": {
+        "catalog_id": 9952,
+        "plan_code": "26scaleamd04-v4-sgp",
+        "base_monthly_net_sgd": 1166.99,
+        "ram_256gb_monthly_net_sgd": 419.99,
+        "included_system_ssds_monthly_net_sgd": 0,
+        "annual_base_net_sgd": 13303.69,
+        "annual_ram_net_sgd": 5039.88,
+        "availability_fqn": "26scaleamd04-v4-sgp.ram-256g-ecc-4800.noraid-0.softraid-2x1920nvme-pcie-gen5-system"
+      }
+    },
+    {
+      "id": "ovh_scale_a6_sg",
+      "provider": "OVHcloud SCALE-a6 2026",
+      "cpu": "AMD EPYC 9655 (96c/192t, Zen 5)",
+      "ram_gb": 256,
+      "storage": "2 × 1.92 TB Gen5 datacenter NVMe system pair (1.92 TB nominal RAID 1)",
+      "currency": "SGD",
+      "monthly_net": 2006.98,
+      "setup_net": 1586.99,
+      "min_term_months": 1,
+      "billing_months": 1,
+      "location": "Singapore SG",
+      "source_url": "https://www.ovhcloud.com/en-sg/bare-metal/scale/scale-a6/",
+      "notes": "S$1,586.99 base plus S$419.99 for 256 GB DDR5 ECC 4800. Includes both system SSDs. Default uncommitted monthly option; 1 Gbps public, 25 TB traffic, 50 Gbps private. Annual prepaid S$23,131.57 with free installation. Rates exclude GST. More cores than 9985WX, with different per-core and concurrency performance; not an exact performance match.",
+      "availability": "72H in exact-configuration stock feed",
+      "sources": [
+        "https://ca.api.ovh.com/1.0/order/catalog/public/baremetalServers?ovhSubsidiary=SG",
+        "https://ca.api.ovh.com/1.0/dedicated/server/datacenter/availabilities?server=26scaleamd06"
+      ],
+      "annual_upfront_net": 23131.57,
+      "annual_upfront_setup_net": 0,
+      "last_checked": "2026-12-02",
+      "price_audit": {
+        "catalog_id": 9952,
+        "plan_code": "26scaleamd06-v4-sgp",
+        "base_monthly_net_sgd": 1586.99,
+        "ram_256gb_monthly_net_sgd": 419.99,
+        "included_system_ssds_monthly_net_sgd": 0,
+        "annual_base_net_sgd": 18091.69,
+        "annual_ram_net_sgd": 5039.88,
+        "availability_fqn": "26scaleamd06-v4-sgp.ram-256g-ecc-4800.noraid-0.softraid-2x1920nvme-pcie-gen5-system"
+      }
+    }
+  ]
+}
